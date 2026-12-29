@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">montmorill&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 19, Total Commits  (last year) : 2374, Total PRs: 62, Total PRs Merged: 38, Merged PRs Percentage: 61.29, Total PRs Reviewed: 0, Total Issues: 13, Contributed to (last year): 35</desc>
+        <desc id="descId">Total Stars Earned: 19, Total Commits  (last year) : 2380, Total PRs: 62, Total PRs Merged: 39, Merged PRs Percentage: 62.90, Total PRs Reviewed: 0, Total Issues: 13, Contributed to (last year): 35</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 127.57028748224616;
+        stroke-dashoffset: 127.56933042675126;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >38</text>
+      >39</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >61.29 %</text>
+      >62.90 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
